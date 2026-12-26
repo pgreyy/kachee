@@ -40,7 +40,16 @@ export function FooterFans() {
         {HOLES.map(([x, r]) => <ellipse key={x} cx={x} cy="299" rx={r} ry="98" />)}
         {/* Cuts the fans off where the letters stand. */}
         <rect y="402" width="1440" height="18" />
-        <text x="66" y="402" textLength="1308" lengthAdjust="spacingAndGlyphs">Kachee</text>
+        {/* The word is typed whole and its K cut away, so the other letters keep their places. The light stick K stands there instead, as tall as the h. */}
+        <clipPath id="foot-achee"><path d="M324 0V190L305 230V360L340 402V420H1440V0Z" /></clipPath>
+        <text x="66" y="402" textLength="1308" lengthAdjust="spacingAndGlyphs" clipPath="url(#foot-achee)">Kachee</text>
+        <g transform="translate(51.6 116) scale(.41997)">
+          <rect x="72" y="250" width="120" height="431" rx="24" style={{ fill: "#fff" }} />
+          <rect x="46" y="206" width="172" height="62" rx="20" style={{ fill: "#fff" }} />
+          <circle cx="132" cy="84" r="126" fill="#FFC93C" />
+          <path d="M132 10L153 61L208 65L166 101L179 155L132 126L85 155L98 101L56 65L111 61Z" fill="#0E1B4A" />
+          <path d="M455 0H648L357 341L640 681H436L230 432V268L282 204Z" fill="#fff" />
+        </g>
       </svg>
     </div>
   );
