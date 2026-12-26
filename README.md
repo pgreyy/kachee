@@ -10,6 +10,13 @@ Group orders for fans, with a deposit from the organiser. Live at [kachee.greyy.
 
 **Testnet only. Unaudited. Do not use it with real money.** The site uses test money and fixed test exchange rates. The starting orders were made by test accounts, with real transactions on Stellar testnet. The ID check and the box check are automatic in this version, so they prove nothing about a person or a parcel.
 
+| Live testnet contract | Address |
+|---|---|
+| fan-orders | [CCZKPYES3MPQCLDYJ5HZY7I22LK5ASXPWVNMDO4XOK54SID2IIE2T6Q7](https://stellar.expert/explorer/testnet/contract/CCZKPYES3MPQCLDYJ5HZY7I22LK5ASXPWVNMDO4XOK54SID2IIE2T6Q7) |
+| exchange | [CA3YNYN2Q5M2CBFZR52GEUE67ZB4OXE7MQTKLPZAHSRI35IHOMFNAEL2](https://stellar.expert/explorer/testnet/contract/CA3YNYN2Q5M2CBFZR52GEUE67ZB4OXE7MQTKLPZAHSRI35IHOMFNAEL2) |
+| attestor | [CAA5DW2BKSEZMNZSJSSJHFOXBQQ5L2RJKNQK3FDIOW5AXYWMWN7HI2KN](https://stellar.expert/explorer/testnet/contract/CAA5DW2BKSEZMNZSJSSJHFOXBQQ5L2RJKNQK3FDIOW5AXYWMWN7HI2KN) |
+| resolver | [CA3AOOSIQUWDJ6N3DDBBOPZH5VIXUDPC73XDA6N4CNNS6XBKSNWVTYEV](https://stellar.expert/explorer/testnet/contract/CA3AOOSIQUWDJ6N3DDBBOPZH5VIXUDPC73XDA6N4CNNS6XBKSNWVTYEV) |
+
 ## How it uses Stellar
 
 | Part | What it does |
@@ -169,3 +176,7 @@ If the token refuses a payment to one account, the amount is kept as a credit th
 ## What makes this different
 
 The shop never joins the app, so fans can order from any shop. The organiser must lock a deposit before receiving the money, and every order shows the minimum refund fans get if the organiser disappears. Backers can help an organiser fund the deposit, and home postage has a maximum shown before anyone joins.
+
+## License
+
+[MIT](LICENSE)
